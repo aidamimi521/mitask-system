@@ -1,0 +1,19 @@
+{
+  "github_user": "ai_damimi",
+  "github_org": "mimi-tech-studio",
+  "repo_name": "mitask-system",
+  "repo_description": "蜜务通任务管理系统 - 蜜幂开发",
+  "repo_url": "https://github.com/mimi-tech-studio/mitask-system.git",
+  "is_private": true,
+  "setup_time": "2026-04-12 22:35:00",
+  "current_branch": "develop",
+  "project": "MI-TASK",
+  "version": "v1.0.0",
+  "developer": "蜜幂 (Mimi)",
+  "last_commit": "🎯 MI-TASK初始提交 | MT-001用户注册功能完成 | 时间: 2026-04-12 22:34:55",
+  "commit_hash": "23c24bd",
+  "next_tag": "v1.0.0-20260412-2235",
+  "update_frequency": "定期更新 (主人要求)",
+  "branch_strategy": "develop分支 (主人指定)",
+  "tag_strategy": "版本标签 (主人要求打好TAG)"
+}
