@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>蜜务通系统 - 用户登录</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="stylesheet" href="/static/css/auth.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="auth-container">
+        <div class="auth-card">
+            <!-- 蜜务通Logo和标题 -->
+            <div class="auth-header">
+                <div class="logo">
+                    <i class="fas fa-honeybee"></i>
+                    <h1>蜜务通</h1>
+                </div>
+                <p class="auth-subtitle">MI-TASK 任务管理系统</p>
+            </div>
+
+            <!-- 登录表单 -->
+            <form id="loginForm" class="auth-form">
+                <!-- 成功注册提示 -->
+                <div id="registerSuccess" class="success-message" style="display: none;">
+                    <div class="success-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3>注册成功！</h3>
+                    <p>您的账号已创建成功，请使用您的账号登录。</p>
+                </div>
+
+                <div class="form-group">
+                    <label for="username">
+                        <i class="fas fa-user"></i> 用户名或邮箱
+                    </label>
+                    <input type="text" id="username" name="username" 
+                           placeholder="请输入用户名或邮箱" 
+                           required>
+                    <div class="error-message" id="usernameError"></div>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">
+                        <i class="fas fa-lock"></i> 密码
+                    </label>
+                    <div class="password-input">
+                        <input type="password" id="password" name="password" 
+                               placeholder="请输入密码" 
+                               required>
+                        <button type="button" class="toggle-password" id="togglePassword">
+                            <i class="fas fa-eye"></i>
+                        </button>
+                    </div>
+                    <div class="error-message" id="passwordError"></div>
+                </div>
+
+                <div class="form-group remember-forgot">
+                    <div class="remember-me">
+                        <input type="checkbox" id="rememberMe" name="rememberMe">
+                        <label for="rememberMe">记住我</label>
+                    </div>
+                    <div class="forgot-password">
+                        <a href="#" class="auth-link">忘记密码？</a>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block" id="loginBtn">
+                    <i class="fas fa-sign-in-alt"></i> 登录
+                </button>
+
+                <div class="auth-footer">
+                    <p>还没有账号？ <a href="/register.html" class="auth-link">立即注册</a></p>
+                </div>
+            </form>
+
+            <!-- 登录成功提示 -->
+            <div id="loginSuccess" class="success-message" style="display: none;">
+                <div class="success-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h3>登录成功！</h3>
+                <p>正在跳转到任务管理页面...</p>
+                <div class="loading-spinner"></div>
+            </div>
+        </div>
+
+        <!-- 系统信息 -->
+        <div class="system-info">
+            <p>© 2026 蜜务通系统 | 版本 1.0.0</p>
+            <p>蜜幂专属开发 | 主人专属服务</p>
+        </div>
+    </div>
+
+    <script src="/static/js/auth.js"></script>
+    <script src="/static/js/login.js"></script>
+</body>
+</html>
